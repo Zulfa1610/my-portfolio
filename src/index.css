@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Averia Gruesa Libre', system-ui, sans-serif;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+.input-style {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid black;
+  font-size: 15px;
+  outline: none;
+}
+.input-style::placeholder {
+  color: gray;              /* slate-500 placeholder */
+}
+
+.input-style:focus {
+  border-color: #facc15;
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.4);
+}
+html {
+  scroll-behavior: smooth;
+}
